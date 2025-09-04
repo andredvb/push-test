@@ -1,1 +1,1 @@
-second content of my file
+initial content of my file
